@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang='zh-CN'>
+<head>
+<base href='../'>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
+<title>2026-12-30 归档 · 体育与运动品牌动态</title>
+<link rel='stylesheet' href='style.css'>
+<style>
+.masthead{position:relative;overflow:hidden;z-index:0}
+.shell{position:relative;z-index:2}
+#wx{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:1}
+.mast-inner{position:relative;z-index:2}
+#weather{position:absolute;top:22px;right:32px;z-index:3;display:flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.06);backdrop-filter:blur(8px);color:#F2F3F5;font:500 13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em}
+#weather .w-ico{font-size:18px;line-height:1}
+#weather .w-city{color:#F2F3F5}
+#weather .w-temp{font-weight:700;font-size:15px}
+#weather .w-label{color:#F2F3F5}
+.masthead.wx-sun{background:radial-gradient(ellipse 55% 80% at 82% -10%, rgba(255,200,90,.45), rgba(255,150,50,.15) 45%, rgba(20,40,30,0) 75%),radial-gradient(ellipse 100% 100% at 20% 110%, rgba(60,90,70,.3), transparent 60%),linear-gradient(180deg,#2a1f10 0%,#3d2f1c 50%,#1a2a22 100%)!important}
+.masthead.wx-cloud{background:radial-gradient(ellipse 120% 100% at 50% -10%, rgba(200,210,225,.4), transparent 55%),linear-gradient(180deg,#3a404c 0%,#525a68 50%,#20242c 100%)!important}
+.masthead.wx-rain{background:radial-gradient(ellipse 120% 90% at 50% -10%, rgba(90,140,200,.45), transparent 60%),linear-gradient(180deg,#0a1828 0%,#1a3050 55%,#081018 100%)!important}
+.masthead.wx-snow{background:radial-gradient(ellipse 120% 90% at 50% -10%, rgba(230,240,255,.4), transparent 60%),linear-gradient(180deg,#253045 0%,#4a5a7a 55%,#182030 100%)!important}
+.masthead.wx-storm{background:radial-gradient(ellipse 120% 110% at 50% -10%, rgba(140,130,220,.5), transparent 60%),linear-gradient(180deg,#080818 0%,#1e1e3a 55%,#060610 100%)!important}
+.masthead.wx-fog{background:radial-gradient(ellipse 140% 110% at 50% 0%, rgba(180,188,196,.6), transparent 70%),linear-gradient(180deg,#3a4048 0%,#4a5058 55%,#2a2e34 100%)!important}
+.masthead.wx-haze{background:radial-gradient(ellipse 140% 110% at 50% 0%, rgba(160,150,130,.55), transparent 70%),linear-gradient(180deg,#4a453c 0%,#5a5448 55%,#2e2a24 100%)!important}
+.masthead.wx-dust{background:radial-gradient(ellipse 140% 110% at 50% 0%, rgba(190,160,100,.55), transparent 70%),linear-gradient(180deg,#5a4a2e 0%,#6b5a38 55%,#332a1a 100%)!important}
+body.wx-rain,body.wx-storm,body.wx-snow,body.wx-fog,body.wx-cloud,body.wx-sun,body.wx-haze,body.wx-dust{background:var(--sys-bg,#F6F5F1)!important}
+.shell{background:transparent!important}
+#wx{opacity:1;filter:brightness(1.9)}
+.masthead{position:relative;z-index:2}
+.pm{list-style:none;margin:0;padding:0;max-height:300px;overflow-y:auto;scrollbar-width:thin}
+.pm::-webkit-scrollbar{width:6px}
+.pm::-webkit-scrollbar-thumb{background:var(--sys-fill-3);border-radius:3px}
+.pm li{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 4px;border-top:1px solid var(--sys-sep);font-size:13.5px;min-height:44px}
+.pm li:first-child{border-top:0}
+.pm .d{font-family:var(--font-mono);font-size:11.5px;font-weight:700;color:var(--sport-action);background:var(--sys-fill-1);border-radius:var(--r-micro);padding:4px 7px;text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pm .t{color:var(--sys-label);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pm .r{font-family:var(--font-mono);font-size:11px;color:var(--sys-label-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.stock-card{background:var(--sys-bg-2);border:1px solid var(--sys-sep);border-radius:var(--r-card);padding:14px 16px;display:grid;gap:5px}
+.stk-h{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:600;color:var(--sys-label)}
+.stk-h .mono{font-size:11px;color:var(--sys-label-3)}
+.stk-price{display:flex;align-items:baseline;gap:6px;font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-size:26px;font-weight:700;color:var(--sys-label);line-height:1.1}
+.stk-unit{font-size:12px;font-weight:500;color:var(--sys-label-3)}
+.stk-chg{font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-size:14px;font-weight:700}
+.stk-chg.up{color:var(--sport-action)}
+.stk-chg.down{color:var(--sport-volt)}
+.stk-time{font-family:var(--font-mono);font-size:11px;color:var(--sys-label-3);font-variant-numeric:tabular-nums}
+.mat-list{display:grid;gap:0}
+.mat-row{display:grid;grid-template-columns:2.6em 1fr auto;gap:8px;align-items:center;padding:4px 0;border-top:1px solid var(--sys-sep);font-size:12.5px;line-height:1.4}
+.mat-row:first-child{border-top:0}
+.mat-sym{font-family:var(--font-mono);font-weight:700;color:var(--sys-label-2);font-size:10.5px}
+.mat-name{color:var(--sys-label-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mat-price{font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-weight:600;color:var(--sys-label);font-size:12.5px;text-align:right}
+.mat-chg{font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-size:11px;font-weight:700;text-align:right;min-width:42px}
+.mat-chg.up{color:var(--sport-action)}
+.mat-chg.down{color:var(--sport-volt)}
+.mat-loading{font-size:11px;color:var(--sys-label-3);padding:6px 0;text-align:center;margin:0}
+.prose blockquote p{display:flex;gap:var(--s4);align-items:flex-start}
+.qtag{flex:0 0 auto;font-weight:700;white-space:nowrap;line-height:1.58;color:var(--sport-action)}
+.qbody{display:block;flex:1 1 auto;min-width:0}
+.rpt-card{position:relative;display:flex;align-items:center;gap:12px;padding:16px 16px 16px 14px;border:1px solid var(--sys-sep);border-radius:var(--r-card);background:var(--sys-bg-2);color:var(--sys-label);text-decoration:none;overflow:hidden;transition:transform var(--dur-2) var(--ease-out),box-shadow var(--dur-2) var(--ease-out)}.rpt-card:hover{transform:translateY(-2px);box-shadow:var(--lift);text-decoration:none}.rpt-card::before{content:'';position:absolute;right:-16px;top:-20px;width:128px;height:128px;background:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22128%22 height=%22128%22 viewBox=%220 0 128 128%22><circle cx=%22100%22 cy=%2224%22 r=%2215%22 fill=%22%231F6F4A%22 fill-opacity=%220.10%22/><path d=%22M0 96 L32 62 L58 82 L88 46 L128 74 L128 128 L0 128 Z%22 fill=%22%231F6F4A%22 fill-opacity=%220.12%22/></svg>') no-repeat;background-size:cover;pointer-events:none}[data-theme='dark'] .rpt-card::before{filter:brightness(1.7)}.rpt-ico{flex:0 0 42px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:var(--sport-action);color:#fff}.rpt-ico svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.rpt-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:3px}.rpt-tx b{font-size:17px;font-weight:600;letter-spacing:-.2px;color:var(--sys-label);line-height:1.2}.rpt-tx i{font-style:normal;font-size:11.5px;color:var(--sys-label-3);letter-spacing:-.1px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.rpt-go{flex:0 0 auto;color:var(--sport-action);font-size:18px;font-weight:700;line-height:1;transition:transform var(--dur-1) var(--ease-out)}.rpt-card:hover .rpt-go{transform:translateX(3px)}
+/* v2 布局：侧栏压缩为信息条，整页统一滚动；正文速读分层 */
+.shell{max-width:1120px;grid-template-columns:188px minmax(0,1fr);gap:32px}
+.side{position:sticky;top:12px;max-height:none;overflow:visible;gap:10px;padding-right:0}
+.side-h{display:none}
+.hist{background:transparent;padding:0}
+.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:0}
+.dates li{min-width:0}
+.dbtn{min-height:28px;padding:3px 4px;border-radius:8px;font-size:11px;gap:4px;width:100%;justify-content:center;letter-spacing:-.2px}
+.dbtn .w,.dbtn .badge-new{display:none}
+.dbtn[aria-current='true']{background:var(--sport-action);color:#fff;opacity:1}
+.dbtn[aria-current='true']::before{display:none}
+.foot{display:none}
+.rpt-card{padding:10px;gap:8px}
+.rpt-ico{width:32px;height:32px;flex:0 0 32px;border-radius:9px}
+.rpt-ico svg{width:17px;height:17px}
+.rpt-tx b{font-size:14px}
+.rpt-go{font-size:14px}
+.stock-card{padding:10px 12px;gap:2px;border-radius:12px}
+.stk-h{font-size:12px}
+.stk-price{font-size:20px}
+.stk-unit{font-size:10px}
+.stk-chg{font-size:12px}
+.stk-time{font-size:9.5px;line-height:1.45}
+#mat-cost .mat-list{display:none;margin-top:4px}
+#mat-cost.open .mat-list{display:grid}
+.mat-row{padding:3px 0;font-size:11.5px}
+.mat-toggle{margin-top:6px;font-size:11px;color:var(--sport-action);text-align:left;padding:2px 0}
+.prose{max-width:820px;margin:0 auto}
+.prose p{font-size:16.5px;line-height:1.72}
+.item{padding:18px 20px}
+.i-body{position:relative}
+.i-body.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.i-body.open{display:block;overflow:visible}
+.i-toggle{margin-left:10px;font-size:12.5px;color:var(--sport-action);border-bottom:1px dashed currentColor;padding:0 0 1px}
+.readbar{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:12px;color:var(--sys-label-2)}
+.readbar button{margin-left:auto;font-size:12px;color:var(--sport-action);border:1px solid var(--sys-sep);border-radius:999px;padding:5px 12px;background:var(--sys-bg-3)}
+.readbar button:hover{border-color:var(--sport-action)}
+@media (max-width:640px){.shell{grid-template-columns:minmax(0,1fr);gap:16px}.side{position:static}.prose{max-width:100%}}
+.sb-m .note{display:block;font-size:11px;color:var(--sys-label-3);padding:0 4px 7px;line-height:1.45;text-align:center}
+.sb,.pm{max-height:none;overflow:visible}
+.prose blockquote p{font-size:15.5px;line-height:1.7}
+.qbody{font-size:15.5px;line-height:1.7}
+.item .meta{display:flex;align-items:center;gap:8px;margin:0 0 6px}
+.item .meta time{font-family:var(--font-mono);font-size:11px;color:var(--sys-label-3);font-variant-numeric:tabular-nums}
+.item .more{display:flex;align-items:center;gap:12px}
+.i-toggle{margin-left:auto}
+.dash{align-items:start}
+.sb-m a{min-height:36px;padding:6px 4px}
+.sb-m .note{padding:0 4px 5px}
+.sb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;align-content:start}
+.sb-g{grid-column:1/-1;padding:8px 2px 5px;position:relative;top:auto;z-index:auto}
+.sb-m .note{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:900px){.sb{grid-template-columns:minmax(0,1fr)}}
+.sb{max-height:320px;overflow-y:auto;overscroll-behavior:contain;padding-right:6px;scrollbar-width:thin}
+.sb::-webkit-scrollbar{width:6px}
+.sb::-webkit-scrollbar-thumb{background:var(--sys-fill-3);border-radius:3px}
+.sb::-webkit-scrollbar-track{background:transparent}
+.prose h2{scroll-margin-top:76px}
+</style>
+</head>
+<body>
+<div class='progress'><i id='prog'></i></div>
+<section class='masthead'>
+  <canvas id='wx'></canvas>
+  <div id='weather' aria-live='polite'><span class=w-ico>⛅</span><span class=w-city>杭州</span><span class=w-temp>5°C</span><span class=w-label>阴 · 风2km/h</span></div>
+  <div class='mast-inner'>
+    <div>
+      <p class='eyebrow'><span class='livedot'></span>Sports &amp; Athletics · Daily Brief <span class='dim'>/ 每日 08:30 自动更新</span></p>
+      <h1>体育与运动品牌动态</h1>
+      <p class='lede'>赛事赛果 · 品牌营销与新品 · 运动品牌市场与渠道 · 资本业绩 · 行业公告</p>
+    </div>
+    <div class='stamp'>
+      <p class='k'>最新一期</p>
+      <b class='v mono'>2026-12-30 周三 13:45</b>
+    </div>
+  </div>
+    <div class='ticker'>
+    <span class='ticker-label'>赛果</span>
+    <div class='ticker-track'><div class='ticker-set'><span class='tk-item'>NBA常规赛 森林狼 vs 掘金 113:101</span><span class='tk-item'>NBA常规赛 勇士 vs 太阳 107:110</span><span class='tk-item'>NBA常规赛 骑士 vs 凯尔特人 120:134</span><span class='tk-item'>NBA常规赛 鹈鹕 vs 猛龙 95:108</span><span class='tk-item'>德篮联 路德维希 vs 拜仁 90:96</span><span class='tk-item'>CBA第20轮 新疆 vs 江苏 74:98</span><span class='tk-item'>CBA第20轮 宁波 vs 深圳 84:93</span><span class='tk-item'>英超第18轮 赫尔城 vs 利兹联 0:5</span><span class='tk-item'>英超第18轮 热刺 vs 布莱顿 1:1</span><span class='tk-item'>英超第18轮 埃弗顿 vs 曼城 0:0</span><span class='tk-item'>FIS世界杯男子超级大回转 哈瑟尔（奥地利） 1:27.65</span><span class='tk-item'>FIS世界杯男子超级大回转 罗根廷（瑞士） +0.33</span><span class='tk-item'>FIS世界杯男子超级大回转 奥德马特/赫克勒（瑞士） +0.35</span><span class='tk-item'>FIS世界杯女子回转 希弗林（美国） 1:50.69</span><span class='tk-item'>FIS世界杯女子回转 莫尔茨（美国） +0.66</span><span class='tk-item'>FIS世界杯女子回转 柳蒂奇（克罗地亚） +0.73</span><span class='tk-item'>NBA常规赛 森林狼 vs 掘金 113:101</span><span class='tk-item'>NBA常规赛 勇士 vs 太阳 107:110</span><span class='tk-item'>NBA常规赛 骑士 vs 凯尔特人 120:134</span><span class='tk-item'>NBA常规赛 鹈鹕 vs 猛龙 95:108</span><span class='tk-item'>德篮联 路德维希 vs 拜仁 90:96</span><span class='tk-item'>CBA第20轮 新疆 vs 江苏 74:98</span><span class='tk-item'>CBA第20轮 宁波 vs 深圳 84:93</span><span class='tk-item'>英超第18轮 赫尔城 vs 利兹联 0:5</span><span class='tk-item'>英超第18轮 热刺 vs 布莱顿 1:1</span><span class='tk-item'>英超第18轮 埃弗顿 vs 曼城 0:0</span><span class='tk-item'>FIS世界杯男子超级大回转 哈瑟尔（奥地利） 1:27.65</span><span class='tk-item'>FIS世界杯男子超级大回转 罗根廷（瑞士） +0.33</span><span class='tk-item'>FIS世界杯男子超级大回转 奥德马特/赫克勒（瑞士） +0.35</span><span class='tk-item'>FIS世界杯女子回转 希弗林（美国） 1:50.69</span><span class='tk-item'>FIS世界杯女子回转 莫尔茨（美国） +0.66</span><span class='tk-item'>FIS世界杯女子回转 柳蒂奇（克罗地亚） +0.73</span></div></div></div></section>
+<div class='shell'>
+  <aside class='side'>
+    <p class='side-h'><span>历史期次</span><span class='mono'>7</span></p>
+    <div class='hist'><ul class='dates'><li><button class='dbtn' type='button' aria-current='true'><span class='d'>2026-11-28</span><span class='w'>周六</span><span class='badge-new'>最新</span></button></li><li><a class='dbtn' href='archive/2026-11-26.html'><span class='d'>2026-11-26</span><span class='w'>周四</span></a></li><li><a class='dbtn' href='archive/2026-11-25.html'><span class='d'>2026-11-25</span><span class='w'>周三</span></a></li><li><a class='dbtn' href='archive/2026-11-24.html'><span class='d'>2026-11-24</span><span class='w'>周二</span></a></li><li><a class='dbtn' href='archive/2026-11-23.html'><span class='d'>2026-11-23</span><span class='w'>周一</span></a></li><li><a class='dbtn' href='archive/2026-11-21.html'><span class='d'>2026-11-21</span><span class='w'>周六</span></a></li><li><a class='dbtn' href='archive/2026-11-20.html'><span class='d'>2026-11-20</span><span class='w'>周五</span></a></li></ul></div>
+    <p class='foot'>历史保留最近 7 个自然日。</p>
+    <a class='rpt-card' href='https://leo666-cloud.github.io/fitness-yoga-report/#overview' target='_blank' rel='noopener'><span class='rpt-ico'><svg viewBox='0 0 24 24'><path d='M4 5h16v14H4z'/><path d='M8 9h8M8 13h8M8 17h5'/></svg></span><span class='rpt-tx'><b>研究报告</b></span><span class='rpt-go'>→</span></a>
+    <div class='stock-card' id='stk-lining'><p class='stk-h'><span>李宁 LI NING</span><span class='mono'>2331.HK</span></p><p class='stk-price'><span>12.870</span><span class='stk-unit'>HKD</span></p><p class='stk-chg up'>+0.050  (+0.39%)</p><p class='stk-time mono'>12/29 16:08:10 · 高13.020 低12.820</p></div>
+    <div class='stock-card' id='mat-cost'><p class='stk-h'><span>工业原材料成本</span><span class='mono'>期货主力</span></p><div class='mat-list'><div class='mat-row'><span class='mat-sym'>PP</span><span class='mat-name'>聚丙烯</span><span class='mat-price'>8470.000</span><span class='mat-chg dn'>-1.34%</span></div><div class='mat-row'><span class='mat-sym'>TA</span><span class='mat-name'>PTA</span><span class='mat-price'>5952.000</span><span class='mat-chg up'>+0.71%</span></div><div class='mat-row'><span class='mat-sym'>L</span><span class='mat-name'>聚乙烯</span><span class='mat-price'>8034.000</span><span class='mat-chg dn'>-1.63%</span></div><div class='mat-row'><span class='mat-sym'>V</span><span class='mat-name'>PVC</span><span class='mat-price'>5306.000</span><span class='mat-chg up'>+0.64%</span></div><div class='mat-row'><span class='mat-sym'>EB</span><span class='mat-name'>苯乙烯</span><span class='mat-price'>8778.000</span><span class='mat-chg up'>+0.98%</span></div><div class='mat-row'><span class='mat-sym'>RU</span><span class='mat-name'>天然橡胶</span><span class='mat-price'>20675.000</span><span class='mat-chg up'>+0.58%</span></div><div class='mat-row'><span class='mat-sym'>RB</span><span class='mat-name'>螺纹钢</span><span class='mat-price'>2936.000</span><span class='mat-chg dn'>-0.58%</span></div></div></div>
+    <button class='totop' id='theme' title='切换亮暗'><span id='theme-ico'>☾</span><span>外观</span></button>
+    <button class='totop' id='totop' onclick='window.scrollTo(0,0)' title='回到顶部'><span>↑</span><span>回到顶部</span></button>
+  </aside>
+  <main>
+    <article>
+      <header class='rhead'><p class='kicker'><span>最新一期</span><span class='dt'>2026-12-30 · 周三</span></p><ul class='rmeta'><li><b>窗口</b>2026-12-29 10:30 ~ 2026-12-30 10:30</li><li><b>条目</b>33</li></ul></header>
+      <nav class='rail'>
+        <div class='rail-in'>
+          <button class='chip' data-sec='s1'><u>01</u>核心要点</button>
+          <button class='chip' data-sec='s2'><u>02</u>赛事竞技</button>
+          <button class='chip' data-sec='s3'><u>03</u>品牌营销</button>
+          <button class='chip' data-sec='s4'><u>04</u>渠道舆论</button>
+          <button class='chip' data-sec='s5'><u>05</u>资本业绩</button>
+          <button class='chip' data-sec='s6'><u>06</u>公告与市场</button>
+        </div>
+      </nav>
+      <div class='dash'>
+  <div class='board'><div class='board-h'><h3>近期赛果速读</h3><span class='cnt mono'>22</span></div><div class='filt' id='sb-filt'></div><ul class='sb'><li class='sb-m lq' data-g='lq'><a href='https://sports.cctv.cn/2026/12/29/ARTIcCLJ3uCsdBQNRFwgmxuw261229.shtml' target='_blank' rel='noopener'><span class='home'>森林狼 vs 掘金</span><span class='sc mono'>113:101</span></a></li><li class='sb-m lq' data-g='lq'><a href='https://nba.hupu.com/games/boxscore/169340' target='_blank' rel='noopener'><span class='home'>勇士 vs 太阳</span><span class='sc mono'>107:110</span></a></li><li class='sb-m lq' data-g='lq'><a href='https://fans.sports.qq.com/post.htm?id=1885899770584629334&mid=69' target='_blank' rel='noopener'><span class='home'>骑士 vs 凯尔特人</span><span class='sc mono'>120:134</span></a></li><li class='sb-m lq' data-g='lq'><a href='https://fans.sports.qq.com/post.htm?id=1885899770584629334&mid=69' target='_blank' rel='noopener'><span class='home'>鹈鹕 vs 猛龙</span><span class='sc mono'>95:108</span></a></li><li class='sb-m lq' data-g='lq'><a href='https://www.lottery.gov.cn/jc/lqsgkj/' target='_blank' rel='noopener'><span class='home'>路德维希 vs 拜仁</span><span class='sc mono'>90:96</span></a></li><li class='sb-m lq' data-g='lq'><a href='https://www.xjmty.com/ay/2026/12-29/nav-42-gD74E2vk.html' target='_blank' rel='noopener'><span class='home'>新疆 vs 江苏</span><span class='sc mono'>74:98</span></a></li><li class='sb-m lq' data-g='lq'><a href='https://news.qq.com/rain/a/20261229A0IBON00' target='_blank' rel='noopener'><span class='home'>宁波 vs 深圳</span><span class='sc mono'>84:93</span></a></li><li class='sb-m fb' data-g='fb'><a href='https://www.ttplus.cn/publish/app/data/2026/12/30/757089/os_news.html' target='_blank' rel='noopener'><span class='home'>赫尔城 vs 利兹联</span><span class='sc mono'>0:5</span></a></li><li class='sb-m fb' data-g='fb'><a href='https://www.ttplus.cn/publish/app/data/2026/12/30/757089/os_news.html' target='_blank' rel='noopener'><span class='home'>热刺 vs 布莱顿</span><span class='sc mono'>1:1</span></a></li><li class='sb-m fb' data-g='fb'><a href='https://www.ttplus.cn/publish/app/data/2026/12/30/757089/os_news.html' target='_blank' rel='noopener'><span class='home'>埃弗顿 vs 曼城</span><span class='sc mono'>0:0</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.fis-ski.com/alpine-skiing/news/2026-27/haaser-continues-perfect-start-to-super-g-season-with-glory-in-bormio' target='_blank' rel='noopener'><span class='home'>哈瑟尔（奥地利）</span><span class='sc mono'>1:27.65</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.fis-ski.com/alpine-skiing/news/2026-27/haaser-continues-perfect-start-to-super-g-season-with-glory-in-bormio' target='_blank' rel='noopener'><span class='home'>罗根廷（瑞士）</span><span class='sc mono'>+0.33</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.fis-ski.com/alpine-skiing/news/2026-27/haaser-continues-perfect-start-to-super-g-season-with-glory-in-bormio' target='_blank' rel='noopener'><span class='home'>奥德马特/赫克勒（瑞士）</span><span class='sc mono'>+0.35</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.sportsnet.ca/olympics/article/mikaela-shiffrin-captures-record-extending-111th-world-cup-victory' target='_blank' rel='noopener'><span class='home'>希弗林（美国）</span><span class='sc mono'>1:50.69</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.sportsnet.ca/olympics/article/mikaela-shiffrin-captures-record-extending-111th-world-cup-victory' target='_blank' rel='noopener'><span class='home'>莫尔茨（美国）</span><span class='sc mono'>+0.66</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.sportsnet.ca/olympics/article/mikaela-shiffrin-captures-record-extending-111th-world-cup-victory' target='_blank' rel='noopener'><span class='home'>柳蒂奇（克罗地亚）</span><span class='sc mono'>+0.73</span></a></li><li class='sb-m other' data-g='other'><a href='https://news.qq.com/rain/a/20261229A0HNKY00' target='_blank' rel='noopener'><span class='home'>朱芊曦 vs 朴佳贤</span><span class='sc mono'>3:0</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.163.com/dy/article/LFB2SRDO05299KEO.html' target='_blank' rel='noopener'><span class='home'>朱芊曦/金成 vs 金谞润/尹孝彬</span><span class='sc mono'>3:0</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.163.com/dy/article/LFB2SRDO05299KEO.html' target='_blank' rel='noopener'><span class='home'>吴晙诚/金娜英 vs 权赫/柳汉娜</span><span class='sc mono'>3:1</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.163.com/dy/article/LFB2SRDO05299KEO.html' target='_blank' rel='noopener'><span class='home'>禹衡圭/崔志旭 vs 林钟勋/吴晙诚</span><span class='sc mono'>3:0</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.zaobao.com.sg/news/sports/story20261229-10219915' target='_blank' rel='noopener'><span class='home'>松本纱季 vs 山口茜</span><span class='sc mono'>2:1</span></a></li><li class='sb-m other' data-g='other'><a href='https://www.163.com/dy/article/LFBJEOAO0552NXJ2_pdya11y.html' target='_blank' rel='noopener'><span class='home'>宫崎友花 vs 明地阳菜</span><span class='sc mono'>2:1</span></a></li></ul></div>
+
+  <div class='board'><div class='board-h'><h3>新品与发售日历</h3><span class='cnt mono'>5</span></div><ul class='pm'><li><time>01-15</time><a class='t' href='https://hypebeast.com/zh/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info' target='_blank' rel='noopener' title='Air Jordan '72 SP'>Air Jordan '72 SP</a><span class='pr mono'>$145·1/15</span></li><li><time>12-28</time><a class='t' href='https://justdrops.com/release/asics/perks-and-mini-x-gel-stratus-mc/1203B168-002' target='_blank' rel='noopener' title='ASICS GEL-STRATUS MC'>ASICS GEL-STRATUS MC</a><span class='pr mono'>$130·12/28</span></li><li><time>12-28</time><a class='t' href='https://hypebeast.cn/2026/12/salomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info' target='_blank' rel='noopener' title='Salomon XT-6 GTX'>Salomon XT-6 GTX</a><span class='pr mono'>独家预购</span></li><li><time>2027东京车展</time><a class='t' href='https://hypebeast.cn/2026/12/adidas-originals-liberty-walk-atmos-superstar-82-collaboration-info' target='_blank' rel='noopener' title='adidas Originals Superstar 82'>adidas Originals Superstar 82</a><span class='pr mono'>车展首发</span></li><li><time>12-28</time><a class='t' href='https://hypebeast.cn/2026/12/pelle-pelle-finals-champs-jacket-knicks-release-info' target='_blank' rel='noopener' title='Pelle Pelle Finals Champs Jacket'>Pelle Pelle Finals Champs Jacket</a><span class='pr mono'>$2500·在售</span></li></ul></div>
+
+</div>
+
+<div class='prose'><h2 id='s1'>01 核心要点</h2><blockquote class='qbox'><p class='qtag'>今日必须先看</p><span class='qbody'>麦克丹尼尔斯<strong>25分</strong>戈贝尔<strong>17分</strong><strong>20</strong>板 森林狼<strong>113-</strong><strong>101</strong>客胜掘金。<strong>12</strong>月<strong>29</strong>日NBA常规赛，森林狼客场<strong>113</strong>比<strong>101</strong>击败掘金，终结对手四连胜；麦克丹尼尔斯<strong>25分</strong><strong>4</strong>篮板<strong>4</strong>助攻，戈贝尔<strong>17分</strong><strong>20</strong>篮板<strong>6</strong>助攻，约基奇<strong>32分</strong><strong>7</strong>篮板。<br><br>CBA第<strong>20</strong>轮江苏<strong>98-</strong><strong>74</strong>大胜新疆 庞峥麟<strong>15</strong>投<strong>12</strong>中砍<strong>28分</strong>。<strong>12</strong>月<strong>29</strong>日CBA常规赛第<strong>20</strong>轮，江苏肯帝亚主场<strong>98</strong>比<strong>74</strong>大胜新疆广汇能源，庞峥麟<strong>15</strong>投<strong>12</strong>中拿<strong>28分</strong>，新疆全场三分<strong>19</strong>投<strong>2</strong>中、篮板<strong>25</strong>比<strong>41</strong>落后<strong>16</strong>个。<br><br>非凡领越斥资约<strong>2.6亿</strong>港元增持李宁<strong>1923.1万</strong>股 持股比例升至<strong>19.04%</strong>。非凡领越公布于<strong>12</strong>月<strong>28</strong>日斥约<strong>2.6亿</strong>港元增持李宁<strong>1923.1万</strong>股，每股均价约<strong>13.71港元</strong>，以外部融资现金支付，持股比例由<strong>18.3%</strong>升至<strong>19.04%</strong>。<br><br>宇树、追觅、李宁、特步签约阿里速卖通「Brand+」出海计划。内媒报道阿里旗下速卖通举办品牌出海闭门会，宇树科技、追觅、李宁、特步现场签约加入「Brand+」超级品牌出海计划；过去一年该计划品牌增长逾<strong>40%</strong>，年销超千万美元品牌数增<strong>64%</strong>。<br><br>第一财经盘点：中国资本<strong>2026</strong>年密集收购全球运动品牌 安踏<strong>15.055亿</strong>欧元持彪马<strong>29.06%</strong>。第一财经盘点<strong>2026</strong>年中国资本在体育消费领域的密集并购：安踏<strong>10</strong>月完成以<strong>15.055亿</strong>欧元收购彪马<strong>29.06%</strong>股权成为第一大股东，CPE源峰拟全资收购猛犸象，比音勒芬、海澜之家、波司登亦分别落子海外运动品牌。</span></blockquote><h2 id='s2'>一、赛事与竞技动态</h2><div class='item'><p class='meta'><span class='src'>央视网</span><time>2026-12-29 21:30</time></p><h3>麦克丹尼尔斯25分戈贝尔17分20板 森林狼113-101客胜掘金</h3><p>12月29日NBA常规赛，森林狼客场113比101击败掘金，终结对手四连胜；麦克丹尼尔斯25分4篮板4助攻，戈贝尔17分20篮板6助攻，约基奇32分7篮板。</p><p class='more'><a href='https://sports.cctv.cn/2026/12/29/ARTIcCLJ3uCsdBQNRFwgmxuw261229.shtml' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>石榴云/新疆日报</span><time>2026-12-29 22:10</time></p><h3>CBA第20轮江苏98-74大胜新疆 庞峥麟15投12中砍28分</h3><p>12月29日CBA常规赛第20轮，江苏肯帝亚主场98比74大胜新疆广汇能源，庞峥麟15投12中拿28分，新疆全场三分19投2中、篮板25比41落后16个。</p><p class='more'><a href='https://www.xjmty.com/ay/2026/12-29/nav-42-gD74E2vk.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>腾讯新闻</span><time>2026-12-29 22:05</time></p><h3>CBA第20轮深圳93-84力克宁波 王浩然末节11分锁定胜局</h3><p>12月29日CBA常规赛第20轮，深圳马可波罗主场93比84战胜宁波町渥，巴吉18分14板6帽、王浩然19分并在末节独得11分，深圳取得两连胜。</p><p class='more'><a href='https://news.qq.com/rain/a/20261229A0IBON00' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>体坛+</span><time>2026-12-30 06:30</time></p><h3>英超第18轮利兹联5-0赫尔城 曼城0-0埃弗顿、热刺1-1布莱顿</h3><p>北京时间12月30日凌晨英超第18轮先赛3场：利兹联客场5比0大胜赫尔城升至第4，埃弗顿主场0比0逼平曼城，热刺主场1比1战平布莱顿。</p><p class='more'><a href='https://www.ttplus.cn/publish/app/data/2026/12/30/757089/os_news.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>FIS</span><time>2026-12-29 22:00</time></p><h3>FIS高山滑雪世界杯博尔米奥站 哈瑟尔1分27秒65夺男子超级大回转冠军</h3><p>12月29日FIS高山滑雪世界杯博尔米奥男子超级大回转，奥地利选手哈瑟尔以1分27秒65夺冠，瑞士选手罗根廷落后0.33秒获亚军，奥德马特与赫克勒并列第三。</p><p class='more'><a href='https://www.fis-ski.com/alpine-skiing/news/2026-27/haaser-continues-perfect-start-to-super-g-season-with-glory-in-bormio' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>Sportsnet</span><time>2026-12-30 02:00</time></p><h3>希弗林夺第111个世界杯冠军 加绍女子回转领先0.66秒夺冠</h3><p>12月29日奥地利加绍FIS女子回转，美国名将希弗林以1分50秒69夺冠，刷新个人世界杯胜场纪录至111场，队友莫尔茨落后0.66秒获亚军、柳蒂奇落后0.73秒获季军。</p><p class='more'><a href='https://www.sportsnet.ca/olympics/article/mikaela-shiffrin-captures-record-extending-111th-world-cup-victory' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>联合早报</span><time>2026-12-29 20:00</time></p><h3>全日本羽毛球锦标赛试行15分制 17岁松本纱季2-1逆转山口茜</h3><p>12月29日全日本综合羽毛球锦标赛女单半决赛，17岁高中生松本纱季在先失一局后以13比15、17比15、15比13逆转世界排名第三的山口茜，晋级决赛对阵宫崎友花。</p><p class='more'><a href='https://www.zaobao.com.sg/news/sports/story20261229-10219915' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>腾讯新闻</span><time>2026-12-29 19:30</time></p><h3>韩国乒乓球全锦赛收官 朱芊曦3-0卫冕女单成就双冠王</h3><p>12月29日韩国全国乒乓球锦标赛女单决赛，朱芊曦以12比10、14比12、11比8直落三局3比0击败朴佳贤，继女双夺冠后连续第二年加冕双冠王。</p><p class='more'><a href='https://news.qq.com/rain/a/20261229A0HNKY00' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>上观新闻</span><time>2026-12-29 18:00</time></p><h3>羽毛球2027年1月4日起全面改用三局15分制 21分制退出国际赛场</h3><p>世界羽联确认自2027年1月4日起国际赛事全面采用三局15分制，结束陪伴20年的21分制；全日本锦标赛已先行试行，山口茜等名将赛后指出节奏判断与体能分配需要重新适应。</p><p class='more'><a href='https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1239098&sid=11' target='_blank' rel='noopener'>阅读原文</a></p></div><h2 id='s3'>二、品牌营销与代言动态</h2><div class='item'><p class='meta'><span class='src'>Just Drops</span><time>2026-12-29 20:00</time></p><h3>Nike Air DT Proto ’92 x Well Off Forever 12月30日发售 定价180美元货号JF7593-100</h3><p>Nike Air DT Proto ’92 x Well Off Forever（货号JF7593-100）将于12月30日美东10点在SNKRS以LEO形式发售，定价180美元，采用白色与金属金配色。</p><p class='more'><a href='https://justdrops.com/release/nike/air-dt-proto-92-well-off-forever/JF7593-100' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>Just Drops</span><time>2026-12-29 20:30</time></p><h3>New Balance Made in UK 991V1 Tweed Luxe Leather 12月30日发售 279.99美元</h3><p>New Balance Made in UK 991V1 Tweed Luxe Leather（货号M991HT1）定于12月30日美东10点在newbalance.com发售，定价279.99美元，配色为Raven with Chipmunk，发售日由11月20日推迟。</p><p class='more'><a href='https://justdrops.com/release/new-balance/made-in-uk-991v1-tweed-luxe-leather/M991HT1' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>Just Drops</span><time>2026-12-29 19:00</time></p><h3>Reebok Women’s Fuel Flex Run 12月29日发售 定价85美元货号100285696</h3><p>Reebok Women’s Fuel Flex Run（货号100285696）于12月29日正式发售，零售价85美元，定位日常轻量训练跑鞋。</p><p class='more'><a href='https://justdrops.com/release/reebok/womens-fuel-flex-run/100285696' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>Just Drops</span><time>2026-12-29 19:30</time></p><h3>New Balance 680v9 12月29日发售 定价84.99美元货号M6802XK</h3><p>New Balance 680v9（货号M6802XK）于12月29日发售，零售价84.99美元，延续680系列稳定支撑跑鞋定位。</p><p class='more'><a href='https://justdrops.com/release/new-balance/680v9/M6802XK' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>Just Drops</span><time>2026-12-29 18:00</time></p><h3>PS New Balance 574 LACE 12月29日发售 定价74.99美元货号P5742OR</h3><p>PS New Balance 574 LACE（货号P5742OR）于12月29日发售，定价74.99美元，配色为NB Navy with Dark Eucalyptus，面向儿童与亲子市场。</p><p class='more'><a href='https://justdrops.com/release/new-balance/ps-574-lace/P5742OR' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>Hypebeast</span><time>2026-12-30 07:02</time></p><h3>SOMEWHERE × Reebok Workout Plus「Set in Stone」开启抽签 定价150美元</h3><p>华盛顿零售商SOMEWHERE为与Reebok联名的Workout Plus「Set in Stone」灰、蓝两款开启美国抽签，每双定价150美元，灰色与蓝色抽签分别于1月5日、1月6日美东中午截止。</p><p class='more'><a href='https://hypebeast.com/2026/12/somewhere-reebok-workout-plus-set-in-stone-blue-grey-raffle-release-info' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>Hypebeast</span><time>2026-12-29 17:46</time></p><h3>Air Jordan OG「Valentine’s Day」官方图曝光 货号JA6745-600定价165美元</h3><p>Jordan Brand公布Air Jordan OG「Valentine’s Day」官方图，配色University Red/Black，货号JA6745-600，定价165美元，计划2027年情人节档期发售。</p><p class='more'><a href='https://hypebeast.com/2026/12/air-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info' target='_blank' rel='noopener'>阅读原文</a></p></div><h2 id='s4'>三、运动品牌渠道与舆论动态</h2><div class='item'><p class='meta'><span class='src'>东方网</span><time>2026-12-29 10:00</time></p><h3>美团2026健身消费观察：体育消费同比增近35% 健身房订单增60%</h3><p>美团《2026健身消费观察》显示，2026年1至11月平台体育运动类消费交易额同比增长近35%，健身房订单同比增长60%，居家1公里内订单增近1.5倍，24小时健身房数量翻倍、200至400平方米小店占比增超三成。</p><p class='more'><a href='https://nw.eastday.com/bjzx/20261229/7d171af0e0ef4e6fbd25ba410223c5c0.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>一财商学院/网易</span><time>2026-12-29 17:02</time></p><h3>美团自营「香蕉熊」24小时健身房上海开2店 年卡999元、30万元招募合伙人</h3><p>美团自营24小时无人健身房「香蕉熊」在上海开出首批2家约200平方米门店，新客体验8元、单次24.9元、月卡179元、季卡349元、年卡999元，并以约30万元单店预算面向全国招募合伙人。</p><p class='more'><a href='https://www.163.com/dy/article/LFB4VQBV05564QJ5.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>烟台市体育局</span><time>2026-12-29 19:00</time></p><h3>山东冰雪消费季烟台主会场启幕 4500㎡冰之梦2.0引入迪卡侬冰雪市集</h3><p>12月29日18时30分山东省冰雪消费季烟台主会场启动，北纬37°冰之梦2.0项目总面积4500平方米、含2300平方米滑冰场与50米真冰滑梯，迪卡侬参与冰雪市集并发放消费券。</p><p class='more'><a href='https://tyj.yantai.gov.cn/col/col2607/art/2026/art_73917c601aaa41cc883a4115f0882eff.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>新华网</span><time>2026-12-29 14:00</time></p><h3>国家体育总局发布2026年我国运动员成绩报告：32个项目148个世界冠军</h3><p>国家体育总局发布《2026年我国运动员取得成绩报告》，全年中国运动员在32个项目获得148个世界冠军、创造28项世界纪录，冬季与室内项目表现突出。</p><p class='more'><a href='https://news.cn/sports/20261229/cf434555920945e89b0e173877697b86/c.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>徐汇区人民政府</span><time>2026-12-29 16:00</time></p><h3>徐汇体育消费调查：人均体育消费5310.7元 阿迪达斯等10家企业获专项资金</h3><p>《徐汇区体育消费调查报告》显示2025年徐汇居民人均体育消费支出5310.7元，2026年IMG康体、露露乐蒙、上海乐动力等10家企业及协会获专项资金，阿迪达斯中国出任2027年体育产业联盟首届轮值单位。</p><p class='more'><a href='https://www.xuhui.gov.cn/xwzx_zybd/20261229/578432.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>腾讯新闻</span><time>2026-12-29 15:00</time></p><h3>2026运动品牌高管与组织架构密集重组 lululemon、On、耐克调整核心职能</h3><p>2026年运动品牌人事变动频繁：lululemon换帅并新设总裁兼首席产品官与首席运营官，On昂跑将全球商务拆分为首席全球市场官与首席客户官，耐克大中华区由Cathy Sparks接任并推进区域整合。</p><p class='more'><a href='https://news.qq.com/rain/a/20261229A0IBNW00' target='_blank' rel='noopener'>阅读原文</a></p></div><h2 id='s5'>四、资本、业绩与市场变化</h2><div class='item'><p class='meta'><span class='src'>AASTOCKS</span><time>2026-12-29 17:00</time></p><h3>非凡领越斥资约2.6亿港元增持李宁1923.1万股 持股比例升至19.04%</h3><p>非凡领越公布于12月28日斥约2.6亿港元增持李宁1923.1万股，每股均价约13.71港元，以外部融资现金支付，持股比例由18.3%升至19.04%。</p><p class='more'><a href='https://www.aastocks.com/en/stocks/news/aafn-con/NOW.1543282/latest-news/AAFN?totc=1' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>AASTOCKS</span><time>2026-12-29 16:00</time></p><h3>宇树、追觅、李宁、特步签约阿里速卖通「Brand+」出海计划</h3><p>内媒报道阿里旗下速卖通举办品牌出海闭门会，宇树科技、追觅、李宁、特步现场签约加入「Brand+」超级品牌出海计划；过去一年该计划品牌增长逾40%，年销超千万美元品牌数增64%。</p><p class='more'><a href='https://www.aastocks.com/en/stocks/news/aafn-con/now.1517860/industry-news/hk6?totc=1' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>第一财经/网易</span><time>2026-12-29 12:39</time></p><h3>第一财经盘点：中国资本2026年密集收购全球运动品牌 安踏15.055亿欧元持彪马29.06%</h3><p>第一财经盘点2026年中国资本在体育消费领域的密集并购：安踏10月完成以15.055亿欧元收购彪马29.06%股权成为第一大股东，CPE源峰拟全资收购猛犸象，比音勒芬、海澜之家、波司登亦分别落子海外运动品牌。</p><p class='more'><a href='https://www.163.com/dy/article/LFALU0RJ0519DDQ2.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>央视网</span><time>2026-12-30 07:00</time></p><h3>NBA重磅交易：奇才将安东尼·戴维斯送至勇士 换追梦、波津、穆迪及2032首轮</h3><p>据ESPN名记Shams报道，华盛顿奇才与金州勇士达成交易，奇才将安东尼·戴维斯送往勇士，换来德雷蒙德·格林、波尔津吉斯、穆迪及一个2032年无保护首轮签。</p><p class='more'><a href='https://sports.cctv.com/2026/12/30/ARTIq9L4e5mSx2lZBf5DAP9w261230.shtml' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>同花顺财经</span><time>2026-12-30 08:00</time></p><h3>安踏任命杰伦·布朗为篮球首席创新官 2026上半年集团收入435.07亿元</h3><p>安踏12月26日官宣NBA球员杰伦·布朗出任篮球首席创新官并参与产品设计、研发与测试，个人完整系列计划2027年发布；2026上半年安踏集团收入435.07亿元同比增12.9%，安踏主品牌177.71亿元同比增4.8%。</p><p class='more'><a href='https://m.10jqka.com.cn/20261230/c683400809.shtml' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>联商网</span><time>2026-12-29 17:21</time></p><h3>2026运动鞋服行业坐实K型分化 全年市场规模约4398亿元、增速约4.2%</h3><p>联商网盘点显示，2026年国内运动鞋服市场规模约4398亿元、增速约4.2%创2014年以来新低，终端平均折扣下探至6.1折、库存周转天数同比增12天；高端户外、专业跑步、冰雪三大品类增速均超11%，单价800元以上产品成交占比由2023年12%升至19%。</p><p class='more'><a href='https://www.linkshop.com/news/2026555376.shtml' target='_blank' rel='noopener'>阅读原文</a></p></div><h2 id='s6'>五、体育行业公告与市场影响</h2><div class='item'><p class='meta'><span class='src'>河南省公共资源交易平台</span><time>2026-12-29 11:20</time></p><h3>许昌第二实验幼儿园体能训练材料等采购A包中标 河南宥佳体育用品36.93万元</h3><ul class='ann-list'><li><b>公告要点</b>：A包由河南宥佳体育用品有限公司中标，金额369300元，含跑酷运动组合、体能运动包等</li><li><b>市场影响</b>：校方对体能训练类软器材与组合 package 需求明确</li><li><b>业绩看点</b>：单包规模虽小但复购稳定，适合标准化小器材组合</li><li><b>后续关注信号</b>：跟进河南各地学前与中小学体能器材采购目录更新</li></ul><p class='more'><a href='https://hnsggzyjy.henan.gov.cn/jyxx/002002/002002003/20261229/9f09b76d-a1a3-469e-b144-d8ad47fe0b6e.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>河北省体育局</span><time>2026-12-29 16:00</time></p><h3>河北体育学院实训综合楼施工中标 中铁二十局7787.01万元</h3><ul class='ann-list'><li><b>公告要点</b>：中铁二十局集团有限公司中标，中标价77870103.01元，工期528日历天</li><li><b>市场影响</b>：体育院校实训空间建设提速，形成后续器材配套需求</li><li><b>业绩看点</b>：基建先行、器械后至，器材采购窗口预计在竣工前释放</li><li><b>后续关注信号</b>：关注河北体育学院后续教学与训练设备招标</li></ul><p class='more'><a href='https://sport.hebei.gov.cn/tongzhigonggao/2026/1229/32641.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>阜阳市公共资源交易中心</span><time>2026-12-29 15:52</time></p><h3>阜南县2026年薄改资金课桌椅及体育器材采购合同公示 258.82万元</h3><ul class='ann-list'><li><b>公告要点</b>：合同金额2588198元，供应商南城茂华校具有限公司，30日历天完成交付</li><li><b>市场影响</b>：县域教育经费对体育器材配建保持刚性</li><li><b>业绩看点</b>：小器材易随课桌椅打包中标，走量稳定</li><li><b>后续关注信号</b>：跟踪安徽各县薄改资金2027年采购计划</li></ul><p class='more'><a href='https://jyzx.fy.gov.cn/fuyang/jyxx/006006/006006004/20261229/4fee1022-b681-4af6-a439-3c13e4b54f91.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>大连市公共资源交易中心</span><time>2026-12-29 14:00</time></p><h3>大连市公安局骑警专业训练装备采购中标 忻骏体育10.565万元</h3><ul class='ann-list'><li><b>公告要点</b>：中标金额105650元，忻骏（上海）体育发展有限公司，评审得分97.94</li><li><b>市场影响</b>：专业防护训练装备采购看重安全认证与成套供应</li><li><b>业绩看点</b>：小批量高规格订单利于产品性能背书</li><li><b>后续关注信号</b>：关注各地公安与消防体能训练装备招标</li></ul><p class='more'><a href='https://ggzyjy.dl.gov.cn/jyxx/002002/002002001/002002001004/20261229/1601000000164958-1.html' target='_blank' rel='noopener'>阅读原文</a></p></div><div class='item'><p class='meta'><span class='src'>河北省体育局</span><time>2026-12-29 15:30</time></p><h3>河北体育学院学府路校区学生公寓加固改造EPC中标 2055.76万元</h3><ul class='ann-list'><li><b>公告要点</b>：联合体中标价20557600元，工期600日历天</li><li><b>市场影响</b>：院校基础设施升级带来配套器材增量</li><li><b>业绩看点</b>：改造类项目的产品导入周期较长但黏性高</li><li><b>后续关注信号</b>：跟踪项目验收前的器材采购公告</li></ul><p class='more'><a href='https://sport.hebei.gov.cn/tongzhigonggao/2026/1229/32639.html' target='_blank' rel='noopener'>阅读原文</a></p></div></div></article>
+</main>
+</div>
+<p class='colophon'>每日 08:30 自动更新 · 历史保留最近 7 天</p>
+<script>
+var p=document.getElementById('prog');
+function paint(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;if(p)p.style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')'}
+addEventListener('scroll',paint,{passive:true});paint();
+var t=document.querySelector('.ticker-track');
+if(t){var w=t.scrollWidth/2;if(w>0)t.style.setProperty('--marquee',Math.round(Math.min(Math.max(w/85,26),90))+'s')}
+try{document.getElementById('totop').onclick=function(){scrollTo({top:0,behavior:'smooth'})}}catch(e){}
+var s=null;try{s=localStorage.getItem('sd-theme')}catch(e){}
+function ap(v){document.documentElement.setAttribute('data-theme',v);var ic=document.getElementById('theme-ico');ic.textContent=v==='dark'?'☀':'☾'}
+if(s){ap(s)}else{ap(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}
+document.getElementById('theme').onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';ap(n);try{localStorage.setItem('sd-theme',n)}catch(e){}};
+document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){var el=document.getElementById(c.dataset.sec);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})}});
+</script>
+<script>
+(function(){
+var w=document.getElementById('weather');if(!w)return;
+var c=document.getElementById('wx');
+var mh=document.querySelector('.masthead');
+var ALL_WX=['wx-sun','wx-cloud','wx-rain','wx-snow','wx-storm','wx-fog','wx-haze','wx-dust'];
+function wxOn(cls){mh.classList.add(cls);document.body.classList.add(cls)}
+function wxClear(){ALL_WX.forEach(function(cl){mh.classList.remove(cl);document.body.classList.remove(cl)})}
+function resize(){if(!c)return;c.width=window.innerWidth;c.height=window.innerHeight}
+resize();addEventListener('resize',resize);
+var drops=[],flash=0;
+function loop(){if(!c)return;var ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);var t=Date.now();var W=c.width,H=c.height;
+drops.forEach(function(d){if(d.kind==='rain'){ctx.strokeStyle=d.bright;ctx.lineWidth=d.lw;ctx.beginPath();ctx.moveTo(d.x,d.y);ctx.lineTo(d.x-d.slant,d.y+d.len);ctx.stroke();d.y+=d.speed;d.x-=d.slant*0.4;if(d.y>H){d.y=-30-Math.random()*40;d.x=Math.random()*(W+200)-100}}
+else if(d.kind==='snow'){ctx.fillStyle=d.color||'rgba(255,255,255,'+d.a+')';ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill();d.y+=d.speed;d.x+=Math.sin(d.y/d.amp+t/d.freq)*d.swing;if(d.y>H+10){d.y=-10;d.x=Math.random()*W}}
+else if(d.kind==='cloud'){var g=ctx.createRadialGradient(d.x,d.y,0,d.x,d.y,d.r);g.addColorStop(0,d.color);g.addColorStop(1,'rgba(200,210,225,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill();d.x+=d.v;if(d.x-d.r>W+50){d.x=-d.r-50;d.y=Math.random()*H*0.6}}
+else if(d.kind==='sun'){ctx.fillStyle='rgba(255,210,130,'+(d.a||0.15)+')';ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill();d.y-=d.v;if(d.y<-30){d.y=H+30;d.x=Math.random()*W}}
+else if(d.kind==='suncore'){ctx.fillStyle='rgba(255,225,160,0.45)';ctx.beginPath();ctx.arc(W*0.82,H*0.1,d.r,0,Math.PI*2);ctx.fill()}});
+if(flash>0){ctx.fillStyle='rgba(255,255,255,'+flash+')';ctx.fillRect(0,0,W,H);flash-=0.04}
+requestAnimationFrame(loop)}
+function setFX(code){drops=[];flash=0;wxClear();
+if(code>=95){wxOn('wx-storm');for(var i=0;i<360;i++){drops.push({kind:'rain',x:Math.random()*2000-100,y:Math.random()*800,len:20,speed:18,slant:6,bright:'rgba(210,230,255,.9)',lw:1.5})}}
+else if([51,53,55,56,57,61,63,65,66,67,80,81,82].indexOf(code)>=0){wxOn('wx-rain');for(var i=0;i<220;i++){drops.push({kind:'rain',x:Math.random()*2000-100,y:Math.random()*800,len:16,speed:12,slant:4,bright:'rgba(200,225,255,.8)',lw:1.2})}}
+else if([71,73,75,77,85,86].indexOf(code)>=0){wxOn('wx-snow');for(var i=0;i<200;i++){var l=Math.random();drops.push({kind:'snow',x:Math.random()*2000,y:Math.random()*800,r:l>0.7?3:1.5,speed:1.2,a:0.8,swing:1,amp:40,freq:1200})}}
+else if(code===0||code===1){wxOn('wx-sun');drops.push({kind:'suncore',r:180});for(var i=0;i<22;i++){drops.push({kind:'sun',x:Math.random()*2000,y:Math.random()*800,r:12+Math.random()*14,a:0.05,v:0.25})}}
+else if(code===45||code===48){wxOn('wx-fog');for(var i=0;i<14;i++){drops.push({kind:'cloud',x:Math.random()*2000,y:Math.random()*600,r:180+Math.random()*150,color:'rgba(180,188,196,.18)',v:0.4})}}else if(code===2||code===3){wxOn('wx-cloud');for(var i=0;i<20;i++){drops.push({kind:'cloud',x:Math.random()*2000,y:Math.random()*400,r:120,color:'rgba(180,190,210,.2)',v:0.6})}}
+loop()}
+function setWX(city,text,temp,wind,code){
+var ico=code===0?'☀️':code===3?'⛅':code>=95?'⛈️':'⛅';
+var html='<span class=w-ico>'+ico+'</span>'
++'<span class=w-city>'+city+'</span>'
++'<span class=w-temp>'+temp+'°C</span>'
++'<span class=w-label>'+text+' · 风'+wind+'km/h</span>';
+w.innerHTML=html;
+setFX(code);
+}
+(async function(){
+function om(){
+var ctl=new AbortController();
+var t=setTimeout(function(){ctl.abort()},8000);
+return fetch('https://api.open-meteo.com/v1/forecast?latitude=30.28&longitude=120.15&current=temperature_2m,weather_code,wind_speed_10m&timezone=auto&_cb='+Date.now(),{signal:ctl.signal})
+.then(function(r){clearTimeout(t);if(!r.ok)throw new Error('OM '+r.status);return r.json()});
+}
+function qw(){
+return fetch('https://pg3qqubnkm.re.qweatherapi.com/v7/weather/now?location=101210101&key=e83435ce53fb48448342b3c2602a3e43&_='+Date.now())
+.then(function(r){if(!r.ok)throw new Error('QW '+r.status);return r.json()})
+.then(function(j){
+if(j.code!=='200')throw new Error('QW code '+j.code);
+var t=j.now.text,code=2;
+if(/晴/.test(t))code=0;else if(/多云/.test(t))code=2;else if(/阴/.test(t))code=3;else if(/雾/.test(t))code=45;
+else if(/雷/.test(t))code=95;else if(/雪/.test(t))code=71;else if(/雨/.test(t))code=61;
+return {current:{temperature_2m:Number(j.now.temp),weather_code:code,wind_speed_10m:Number(j.now.wind_speed)}};
+});
+}
+function apply(j){
+var n=j.current,code=n.weather_code,temp=Math.round(n.temperature_2m),wind=Math.round(n.wind_speed_10m);
+var txt;if(code===0)txt='晴';else if(code===1)txt='多云';else if(code===2||code===3)txt='阴';else if(code===45||code===48)txt='雾';else if(code>=51&&code<=57)txt='毛毛雨';else if(code>=61&&code<=67)txt='雨';else if(code>=80&&code<=82)txt='阵雨';else if(code>=71&&code<=77)txt='雪';else if(code>=85&&code<=86)txt='雨夹雪';else if(code>=95)txt='雷暴';else txt='多云';
+setWX('杭州',txt,temp,wind,code);
+}
+om().catch(function(){return new Promise(function(res){setTimeout(function(){res(om())},400)})}).catch(qw).then(apply).catch(function(e){console.error('weather',e);
+w.innerHTML='<span class=w-ico>🌡️</span><span class=w-city>杭州</span><span class=w-temp>--</span><span class=w-label>天气暂不可用</span>';
+});
+})();
+})();
+</script>
+<script src='history.js'></script>
+<script>(function(){var filt=document.getElementById('sb-filt');if(!filt)return;var labels={all:'全部',nba:'NBA',cb:'CBA',cba:'CBA',fb:'足球',ucl:'足球',snk:'斯诺克',ten:'网球',tennis:'网球',golf:'高尔夫',uel:'欧联',bwf:'羽乒',bike:'自行车',cycling:'自行车',esports:'电竞',motor:'F1',f1:'F1',og:'综合',nfl:'NFL',ipl:'板球',rugby:'橄榄球'};var order=['all','nba','cb','fb','snk','ten','og','ucl','uel','tennis','golf','bwf','bike','cycling','esports','motor','f1','nfl','cba','ipl','rugby'];var groups={};document.querySelectorAll('.sb li[data-g]').forEach(function(li){var g=li.getAttribute('data-g');if(g)groups[g]=1});var keys=Object.keys(groups);keys.sort(function(a,b){var ia=order.indexOf(a);var ib=order.indexOf(b);if(ib<0)ib=99;return ia-ib});keys.unshift('all');function apply(f){document.querySelectorAll('.sb li[data-g]').forEach(function(row){row.style.display=(f==='all'||row.getAttribute('data-g')===f)?'':'none'})}keys.forEach(function(g,i){var b=document.createElement('button');b.type='button';b.className='f'+(i===0?' active':'');b.setAttribute('data-f',g);b.textContent=labels[g]||'其他';b.addEventListener('click',function(){filt.querySelectorAll('.f').forEach(function(x){x.classList.remove('active')});b.classList.add('active');apply(g)});filt.appendChild(b)});apply('all')})();</script>
+<script>
+(function(){
+function build(){
+var cls=document.body.className;
+var rain=/wx-rain|wx-storm/.test(cls),snow=/wx-snow/.test(cls),fog=/wx-fog|wx-haze/.test(cls);
+var old=document.getElementById('fx2');if(old)old.remove();
+if(!rain&&!snow&&!fog)return;
+var cv=document.createElement('canvas');cv.id='fx2';
+cv.style.cssText='position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:1';
+document.body.appendChild(cv);
+var c=cv.getContext('2d'),W,H;
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+var P=[],N=rain?300:snow?240:44;
+for(var i=0;i<N;i++){P.push({x:Math.random()*W,y:Math.random()*H,v:rain?4.2:snow?1.0:0.4,r:rain?1.9:snow?2.8:80+Math.random()*H,a:rain?0.7:snow?0.7:0.22})}
+function loop(){c.clearRect(0,0,W,H);P.forEach(function(p){
+if(p.y>H){p.y=-20;p.x=Math.random()*W}
+});requestAnimationFrame(loop)}
+loop();
+}
+build();
+new MutationObserver(function(){build()}).observe(document.body,{attributes:true,attributeFilter:['class']});
+})();
+</script>
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var pairs=[];
+  items.forEach(function(it){
+    var h3=it.querySelector('h3');
+    if(!h3){return;}
+    if(it.querySelector('.ann-list')){return;}
+    var more=it.querySelector('.more');
+    var wrap=document.createElement('div');
+    wrap.className='i-body clamp';
+    var nodes=[];
+    var started=false;
+    [].slice.call(it.children).forEach(function(c){
+      if(c===h3){started=true;return;}
+      if(!started){return;}
+      if(c.classList&&c.classList.contains('meta')){return;}
+      if(c===more){return;}
+      nodes.push(c);
+    });
+    if(!nodes.length){return;}
+    it.insertBefore(wrap,nodes[0]);
+    nodes.forEach(function(n){wrap.appendChild(n);});
+    var over=wrap.scrollHeight-wrap.clientHeight;
+    if(over<48){wrap.classList.remove('clamp');return;}
+    var btn=document.createElement('button');
+    btn.type='button';
+    btn.className='i-toggle';
+    btn.textContent='展开';
+    var host=more||it;
+    host.appendChild(btn);
+    btn.addEventListener('click',function(e){
+      e.preventDefault();
+      var on=wrap.classList.toggle('open');
+      wrap.classList.toggle('clamp',!on);
+      btn.textContent=on?'收起':'展开';
+    });
+    pairs.push({w:wrap,b:btn});
+  });
+
+  if(pairs.length<3){return;}
+  var pros=document.querySelector('.prose');
+  if(!pros){return;}
+  var bar=document.createElement('div');
+  bar.className='readbar';
+  var lbl=document.createElement('span');
+  lbl.textContent='长段落已折叠，可逐条展开';
+  bar.appendChild(lbl);
+  var all=document.createElement('button');
+  all.type='button';
+  all.textContent='全部展开';
+  bar.appendChild(all);
+  pros.insertBefore(bar,pros.firstChild);
+  var expanded=false;
+  all.addEventListener('click',function(){
+    expanded=!expanded;
+    pairs.forEach(function(p){
+      p.w.classList.toggle('open',expanded);
+      p.w.classList.toggle('clamp',!expanded);
+      p.b.textContent=expanded?'收起':'展开';
+    });
+    all.textContent=expanded?'全部收起':'全部展开';
+  });
+})();
+</script>
+</body>
+</html>
